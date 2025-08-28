@@ -1,0 +1,3 @@
+C:/Users/Gabytel/Documents/AAENGELETRONICA/3/ESTRUTURADEDADOS/TRABALHO/cmake-build-debug/CMakeFiles/TRABALHO.dir
+C:/Users/Gabytel/Documents/AAENGELETRONICA/3/ESTRUTURADEDADOS/TRABALHO/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Gabytel/Documents/AAENGELETRONICA/3/ESTRUTURADEDADOS/TRABALHO/cmake-build-debug/CMakeFiles/rebuild_cache.dir
